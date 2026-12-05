@@ -9,6 +9,7 @@ import {trace} from "./debug.mjs";
 import {findOutfit} from "./outfits.mjs";
 import {planEnter, planLeave, sceneOutfitName} from "./stage-logic.mjs";
 import {baseOf, currentOutfitId, getOutfits, isActiveGM} from "./store.mjs";
+import {tipUsed} from "./tips.mjs";
 import {countFeature} from "./usage.mjs";
 import {wear} from "./wear.mjs";
 
@@ -41,6 +42,7 @@ export async function enterPlace(token, {key, outfit, restore}) {
   if ( plan.remember ) await token.update({[`flags.${MODULE_ID}.placeBack.${key}`]: plan.previous});
   if ( !plan.wear ) return false;
   countFeature(MODULE_ID, "placeWorn");
+  tipUsed(MODULE_ID, "placeWorn");
   trace.add("place: enter", {token: token.uuid, key, outfit: found.label});
   return !!(await wear(token, plan.wear, {source: "place", notify: false}));
 }

@@ -15,6 +15,7 @@ import {isVideo, stageName, usableOutfits} from "./outfits.mjs";
 import {DEPTH_SCALES, PLACES, emptyStage, layoutStage, normalizeDepth, normalizeStage, resolveExpression, sameSubject,
   stageMetrics, startOutfit, withSlot, withSpeaker, withoutSlot, changeSlot, MAX_SLOTS} from "./stage-logic.mjs";
 import {baseOf, currentOutfitId, getOutfits, resolveTarget} from "./store.mjs";
+import {tipUsed} from "./tips.mjs";
 import {countFeature} from "./usage.mjs";
 import {wear} from "./wear.mjs";
 
@@ -179,7 +180,10 @@ export async function addToStage(target, {outfit = null, side = null, speaking =
   if ( !state ) return null;
   if ( full ) ui.notifications.warn(t("STW.Stage.full", {max: MAX_SLOTS}));
   else if ( !added ) ui.notifications.warn(t("STW.Stage.noImage", {name: resolved.actor.name}));
-  else countFeature(MODULE_ID, "stageShown");
+  else {
+    countFeature(MODULE_ID, "stageShown");
+    tipUsed(MODULE_ID, "stageShown");
+  }
   trace.add("stage: add", {actor: resolved.base.name});
   if ( open ) controls.open();
   return state;
@@ -224,7 +228,10 @@ export async function showStage(actors, {replace = true, speaker = null, backdro
     }
     return next;
   });
-  if ( state?.active ) countFeature(MODULE_ID, "stageShown");
+  if ( state?.active ) {
+    countFeature(MODULE_ID, "stageShown");
+    tipUsed(MODULE_ID, "stageShown");
+  }
   if ( open ) controls.open();
   return state;
 }

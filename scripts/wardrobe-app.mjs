@@ -10,6 +10,7 @@ import {ARMOR_TYPES, EXPRESSIONS, alternateFiles, fileStem, hasAuto, isVideo, no
   quickStartOutfits, uniqueNames, usableOutfits, withoutQuery} from "./outfits.mjs";
 import {baseOf, canEdit, canWear, currentOutfitId, fileRights, getOutfits, resolveTarget, saveOutfits} from "./store.mjs";
 import {addToStage} from "./stage.mjs";
+import {renderTip, tipUsed} from "./tips.mjs";
 import {countFeature} from "./usage.mjs";
 import {VARIETY_MODES} from "./variety-logic.mjs";
 import {getVariety, saveVariety} from "./variety.mjs";
@@ -269,6 +270,7 @@ export class WardrobeApp extends HandlebarsApplicationMixin(ApplicationV2) {
     super._onRender(context, options);
     const element = this.element;
     element.dataset.stwTheme = setting("theme");
+    renderTip(element.querySelector(".window-content"), MODULE_ID, {app: this});
     if ( !context.editable ) return;
     for ( const field of element.querySelectorAll("[data-field]") ) {
       field.addEventListener("change", event => this.#onField(event, field));
@@ -549,6 +551,7 @@ export class WardrobeApp extends HandlebarsApplicationMixin(ApplicationV2) {
     }
     await this.#save(outfits);
     countFeature(MODULE_ID, "gearLinked");
+    tipUsed(MODULE_ID, "gearLinked");
     ui.notifications.info(t("STW.Gear.linked", {item: item.name, outfit: outfit.label}));
   }
 

@@ -14,6 +14,7 @@ import {trace} from "./debug.mjs";
 import {FEELINGS, FEELING_KEYS, feelingDuration, feelingKey, outfitForFeeling, parseFeelingMessage, planFeeling} from "./feelings-logic.mjs";
 import {canWear, currentOutfitId, getOutfits, resolveTarget} from "./store.mjs";
 import {setStageFeeling, stageTarget} from "./stage.mjs";
+import {tipUsed} from "./tips.mjs";
 import {countFeature} from "./usage.mjs";
 import {wear} from "./wear.mjs";
 
@@ -126,7 +127,10 @@ export async function setFeeling(target, ref, {notify = true} = {}) {
   const message = {type: "feel", actorId: who.actorId, tokenUuid: who.tokenUuid, feeling, seconds};
   display(message);
   game.socket.emit(SOCKET, message);
-  if ( feeling ) countFeature(MODULE_ID, "feelingShown");
+  if ( feeling ) {
+    countFeature(MODULE_ID, "feelingShown");
+    tipUsed(MODULE_ID, "feelingShown");
+  }
   trace.add("feeling", {actor: base.name, feeling});
 
   // The outfit

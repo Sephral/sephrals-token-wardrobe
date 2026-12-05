@@ -5,6 +5,7 @@
 // no usage counter counts and the canvas and the scene stay as they are.
 
 import {MODULE_ID, esc, setting, t} from "./config.mjs";
+import {tipListHtml} from "./tips.mjs";
 import {markSample, openSampleDialog, openSampleHtml, sampleActions, sampleBlocked, sampleCast, sampleId} from "./samples.mjs";
 import {SAMPLE_IMAGES, sampleBackdropList, sampleCharacters, sampleStageState} from "./sample-data.mjs";
 import {emptyStage} from "./stage-logic.mjs";
@@ -279,6 +280,11 @@ export function sampleWindows() {
   palette("palette-empty-player", t("STW.Sample.paletteEmptyPlayer"), {character: "mira", viewer: PLAYER_VIEWER, feelings: false});
   entries.push({
     id: "scene", label: t("STW.Sample.scene"), group: t("STW.Sample.group.places"), open: () => openSceneSample(t("STW.Sample.scene"))
+  });
+
+  entries.push({
+    id: "tips", label: t("STW.Sample.tips"), group: t("STW.Sample.group.wardrobe"),
+    open: () => openSampleHtml({moduleId: MODULE_ID, id: "tips", title: t("STW.Sample.tips"), body: tipListHtml(MODULE_ID), width: 520})
   });
 
   // Questions as the real dialogs: their buttons only say that they do nothing

@@ -5,6 +5,7 @@
 
 import {MODULE_ID, flagDeletion, isDeletion, setting, t} from "./config.mjs";
 import {trace} from "./debug.mjs";
+import {tipUsed} from "./tips.mjs";
 import {countFeature} from "./usage.mjs";
 import {cycleOutfit, findOutfit, isVideo, nameChange, textureScale, usableOutfits} from "./outfits.mjs";
 import {requestSync} from "./relay.mjs";
@@ -337,6 +338,7 @@ export async function stepSelected(direction) {
     return;
   }
   countFeature(MODULE_ID, "keyStep");
+  tipUsed(MODULE_ID, "keyStep");
   for ( const target of targets ) await step(target, direction, {notify: targets.length === 1});
 }
 

@@ -9,6 +9,7 @@ import {MODULE_ID, t} from "./config.mjs";
 import {trace} from "./debug.mjs";
 import {normalizeVariety, pickVariant, varietyPool} from "./variety-logic.mjs";
 import {baseOf, canWear, currentOutfitId, getOutfits} from "./store.mjs";
+import {tipUsed} from "./tips.mjs";
 import {countFeature} from "./usage.mjs";
 import {lookData, wear} from "./wear.mjs";
 
@@ -35,7 +36,10 @@ export function getVariety(actor) {
  */
 export function saveVariety(actor, config) {
   const clean = normalizeVariety(config);
-  if ( clean.mode !== "off" ) countFeature(MODULE_ID, "varietySet");
+  if ( clean.mode !== "off" ) {
+    countFeature(MODULE_ID, "varietySet");
+    tipUsed(MODULE_ID, "varietySet");
+  }
   return baseOf(actor).setFlag(MODULE_ID, "variety", clean);
 }
 

@@ -197,10 +197,15 @@ An item with no sign of an equipped state counts as not equipped, so a system wi
 | Stage expressions put the outfit on | Off: an expression on the stage only changes the stage. On: the character also puts the outfit on. |
 | Show the conversation stage | Show the stage on this device. This device only. |
 | Size of the stage portraits | Small, normal or large on this device. This device only. |
+| Show tips (Did you know?) | Shows the tip line in the wardrobe window. This device only. |
 
 The keys *Next backdrop of the stage* and *Previous backdrop of the stage* (GM) and the seven keys of the feelings are set in Foundry’s key settings.
 
 The settings tab also has *Wardrobe* (opens the wardrobe of the selected token or your character) and *Conversation stage* (opens the stage controls, GM only).
+
+## Tips
+
+The wardrobe window shows a quiet line *Did you know?* with a tip about a feature that this browser has not used yet in this world. *Show me* points at the control, *Next tip* moves on, *Hide this tip* drops it for good and *No tips* switches the tips off. The setting *Show tips (Did you know?)* in the module settings (this device only) brings them back. What was used or hidden is kept in the browser only, nothing is sent.
 
 ## Self test
 

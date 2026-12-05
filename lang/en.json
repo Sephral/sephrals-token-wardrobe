@@ -1,5 +1,13 @@
 {
   "STW": {
+    "Tips": {
+      "place": "Outfits can go with a place: give a Region the behavior \"Put on outfit\", or pick one in the scene configuration.",
+      "variety": "Placed tokens that are not linked can all look different: switch on \"Every figure different\" in the wardrobe.",
+      "stage": "The conversation stage shows portraits large on every screen. Open it with the Stage button in the wardrobe.",
+      "feeling": "Show a feeling with Shift+Alt+1 to 6: a symbol appears over the token, and an outfit with a matching mood goes on.",
+      "gear": "An outfit can go on by itself when an item is equipped: drop the item on an outfit card, or open its automation.",
+      "keys": "Choose keys for \"Next outfit\" and \"Previous outfit\" in Foundry's key settings to step through outfits of selected tokens."
+    },
     "LANGUAGE": {
       "default": "Like Foundry",
       "de": "Deutsch",
@@ -438,6 +446,7 @@
         "questions": "Questions"
       },
       "wardrobeGm": "Wardrobe with outfits (GM)",
+      "tips": "Tips (Did you know?)",
       "wardrobeEmpty": "Wardrobe without outfits",
       "wardrobeToken": "Wardrobe of a single token",
       "wardrobePlayer": "Wardrobe as a player sees it",

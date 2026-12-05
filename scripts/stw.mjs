@@ -19,6 +19,7 @@ import {openStageControls} from "./stage-app.mjs";
 import {addToStage, flipSide, getStage, hideStage, removeFromStage, renderStage, setBackdrop, setDepth, setExpression,
   setPan, setPlace, setSpeaker, setTint, showBackdrop, showStage, stageTarget, startStage, stepBackdrop} from "./stage.mjs";
 import {sampleWindows} from "./sample-windows.mjs";
+import {registerTips} from "./tips.mjs";
 import {registerUsage} from "./usage.mjs";
 import {startTranslatorRefresh} from "./translator-refresh.mjs";
 import {canReroll, getVariety, onPreCreateToken, rerollLook, saveVariety} from "./variety.mjs";
@@ -51,6 +52,14 @@ function openForSelection() {
 
 Hooks.once("init", () => {
   registerHubModule({moduleId: MODULE_ID, tested: TESTED_VERSIONS});
+  registerTips(MODULE_ID, [
+    {key: "placeWorn", text: "STW.Tips.place", player: false},
+    {key: "varietySet", text: "STW.Tips.variety", player: false, highlight: "[data-action='variety']"},
+    {key: "stageShown", text: "STW.Tips.stage", player: false, highlight: "[data-action='stage']"},
+    {key: "feelingShown", text: "STW.Tips.feeling", available: () => !!setting("feelings")},
+    {key: "gearLinked", text: "STW.Tips.gear", player: false, highlight: "[data-action='auto']"},
+    {key: "keyStep", text: "STW.Tips.keys"}
+  ]);
   registerSettings({
     language: value => changeLanguage(value, redraw),
     redraw,

@@ -1,5 +1,13 @@
 {
   "STW": {
+    "Tips": {
+      "place": "Outfits können zu einem Ort gehören: Gib einer Region das Verhalten „Outfit anziehen“ oder wähle eins in der Szenenkonfiguration.",
+      "variety": "Platzierte, nicht verknüpfte Token können alle anders aussehen: Schalte im Kleiderschrank „Jede Figur anders“ ein.",
+      "stage": "Die Gesprächsbühne zeigt Porträts groß auf jedem Bildschirm. Öffne sie mit dem Knopf „Bühne“ im Kleiderschrank.",
+      "feeling": "Zeige ein Gefühl mit Umschalt+Alt+1 bis 6: Über dem Token erscheint ein Symbol, und ein Outfit mit passender Stimmung wird angezogen.",
+      "gear": "Ein Outfit zieht sich von selbst an, sobald ein Gegenstand angelegt wird: Zieh ihn auf eine Outfit-Karte oder öffne die Automatik.",
+      "keys": "Lege in den Tasteneinstellungen von Foundry Tasten für „Nächstes Outfit“ und „Voriges Outfit“ fest und wechsle so durch die Outfits."
+    },
     "LANGUAGE": {
       "default": "Wie Foundry",
       "de": "Deutsch",
@@ -438,6 +446,7 @@
         "questions": "Rückfragen"
       },
       "wardrobeGm": "Kleiderschrank mit Outfits (SL)",
+      "tips": "Tipps (Wusstest du?)",
       "wardrobeEmpty": "Kleiderschrank ohne Outfits",
       "wardrobeToken": "Kleiderschrank eines einzelnen Tokens",
       "wardrobePlayer": "Kleiderschrank aus Spielersicht",
