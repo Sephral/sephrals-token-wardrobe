@@ -18,7 +18,8 @@ import {WardrobeApp, autoFormContent, suggestContent, varietyFormContent} from "
 
 /** Stand ins for the user the palettes are drawn for. */
 const GM_VIEWER = {isGM: true};
-const PLAYER_VIEWER = {isGM: false, id: "stw-sample-player"};
+// A stand in player: Foundry 14.371 asks the user for its role when it tests document permissions
+const PLAYER_VIEWER = {isGM: false, id: "stw-sample-player", role: 1, hasRole: () => false, can: () => false};
 
 /* -------------------------------------------- */
 /*  The made-up characters                      */
