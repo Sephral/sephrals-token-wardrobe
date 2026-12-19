@@ -921,7 +921,8 @@
   flex-direction: column;
   align-items: stretch;
   gap: 3px;
-  width: 78px;
+  /* wide enough for outfit names like "Kampfausrüstung" or "Schicke Kleidung" */
+  width: 104px;
   height: auto;
   padding: 3px;
   border-radius: 8px;
