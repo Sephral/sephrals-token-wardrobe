@@ -7,6 +7,7 @@ import {registerDebug} from "./debug.mjs";
 import {saveDebugFile} from "./debug-file.mjs";
 import {onCloseTokenHUD, onRenderTokenHUD, refreshTokenHUD} from "./hud.mjs";
 import {registerHubModule} from "./hub.mjs";
+import {registerTools} from "./menu.mjs";
 import {onRenderSceneConfig, registerBehavior, registerPlaces} from "./places.mjs";
 import {applyModuleLanguage} from "./language.mjs";
 import {baseOf, getOutfits, currentOutfitId, defaultTarget, resolveTarget, wearableOutfits} from "./store.mjs";
@@ -52,6 +53,8 @@ function openForSelection() {
 
 Hooks.once("init", () => {
   registerHubModule({moduleId: MODULE_ID, tested: TESTED_VERSIONS});
+  registerTools(MODULE_ID, {tools: [{id: "wardrobe", title: "STW.Window.menuTitle", icon: "fa-solid fa-shirt", category: "scene", order: 30, visible: () => game.user.isGM || !!setting("playersWear"),
+    open: () => openForSelection()}]});
   registerTips(MODULE_ID, [
     {key: "placeWorn", text: "STW.Tips.place", player: false},
     {key: "varietySet", text: "STW.Tips.variety", player: false, highlight: "[data-action='variety']"},
