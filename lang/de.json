@@ -68,7 +68,7 @@
       },
       "stageBackdrop": {
         "name": "Abdunklung der Gesprächsbühne",
-        "hint": "Wie dunkel der Bildschirm hinter den Porträts ist, wenn der SL eine Bühne öffnet. Der SL kann sie für die laufende Bühne ändern."
+        "hint": "Wie dunkel der Bildschirm hinter den Porträts ist, wenn die SL eine Bühne öffnet. Die SL kann sie für die laufende Bühne ändern."
       },
       "stageWear": {
         "name": "Bühnenausdruck zieht das Outfit an",
@@ -165,11 +165,11 @@
       "emptyText": "Ein Outfit ist ein Porträt und ein Tokenbild mit einem Namen. Ein Klick zieht es an, und Bogen und Token wechseln gemeinsam.",
       "quickStart": "Mit drei Outfits beginnen",
       "dropHint": "Bilder hierher ziehen: vom Computer, aus dem Dateibrowser oder von einer anderen Figur. Dateien wie held-token und held-portrait werden ein Outfit.",
-      "noFiles": "Du darfst keine Dateien durchsuchen oder hochladen. Outfits anziehen kannst du trotzdem. Der SL kann Dateizugriff in den Berechtigungen erlauben.",
+      "noFiles": "Du darfst keine Dateien durchsuchen oder hochladen. Outfits anziehen kannst du trotzdem. Die SL kann Dateizugriff in den Berechtigungen erlauben.",
       "noUpload": "Du darfst keine Dateien hochladen, deshalb gehen keine Bilder vom Computer. Bilder aus dem Dateibrowser funktionieren weiter.",
       "noBrowse": "Du darfst keine Dateien durchsuchen. Ziehe Bilder hinein oder lade sie hoch.",
-      "noUploadNotice": "Du darfst keine Dateien hochladen. Bitte den SL um die Berechtigung.",
-      "noBrowseNotice": "Du darfst keine Dateien durchsuchen. Bitte den SL um die Berechtigung oder ziehe ein Bild ins Fenster.",
+      "noUploadNotice": "Du darfst keine Dateien hochladen. Bitte die SL um die Berechtigung.",
+      "noBrowseNotice": "Du darfst keine Dateien durchsuchen. Bitte die SL um die Berechtigung oder ziehe ein Bild ins Fenster.",
       "nothingNew": "Nichts Neues: diese Bilder sind schon im Kleiderschrank.",
       "added": "Outfits hinzugefügt: {count}.",
       "copied": "Outfits von {name} kopiert: {count}.",
@@ -293,7 +293,7 @@
       "menuLabel": "Bühne öffnen",
       "menuHint": "Öffnet die Steuerung der Gesprächsbühne (SL).",
       "entry": "Auf die Gesprächsbühne holen",
-      "gmOnly": "Nur der SL kann die Gesprächsbühne steuern.",
+      "gmOnly": "Nur die SL kann die Gesprächsbühne steuern.",
       "full": "Auf der Bühne ist Platz für {max} Porträts.",
       "noImage": "{name} hat kein Bild für die Bühne.",
       "realName": "Echter Name: {name}",
@@ -401,7 +401,7 @@
       "sound": "Umgebungsgeräusch",
       "playlist": "Playlist",
       "noPlaylist": "Keine Playlist",
-      "editHint": "Das Geräusch läuft auf jedem Bildschirm, solange die Kulisse steht. Eine Playlist startet der SL, der zur Kulisse wechselt.",
+      "editHint": "Das Geräusch läuft auf jedem Bildschirm, solange die Kulisse steht. Eine Playlist startet die SL, die zur Kulisse wechselt.",
       "empty": "Noch keine Kulissen. Füge ein breites Bild hinzu, zum Beispiel eine Taverne oder einen Waldweg, oder zieh ein Bild hierher.",
       "none": "In der Sammlung sind noch keine Kulissen.",
       "known": "Dieses Bild ist schon in der Sammlung.",
@@ -410,7 +410,7 @@
     "Feeling": {
       "title": "Gefühl",
       "clear": "Kein Gefühl",
-      "off": "Der SL hat die Gefühle ausgeschaltet.",
+      "off": "Die SL hat die Gefühle ausgeschaltet.",
       "noRight": "Du darfst für {name} kein Gefühl zeigen.",
       "happy": "Fröhlich",
       "angry": "Wütend",
