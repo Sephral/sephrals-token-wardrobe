@@ -46,7 +46,7 @@ async function saveBackdrops(list) {
 
 /**
  * Add backdrops from picture files (GM). Files which are in the library already are skipped.
- * @param {string[]} paths
+ * @param {string|string[]} paths   One path or a list
  * @returns {Promise<import("./backdrop-logic.mjs").Backdrop[]>}   The new backdrops
  */
 export async function addBackdrops(paths) {

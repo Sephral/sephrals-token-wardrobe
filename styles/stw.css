@@ -55,7 +55,8 @@
 /*  Shared                                      */
 /* -------------------------------------------- */
 
-.stw-app button {
+/* The buttons of the title bar keep Foundry's look. :where() adds nothing to the weight of the rule. */
+.stw-app button:where(:not(.header-control)) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -75,7 +76,7 @@
   cursor: pointer;
 }
 
-.stw-app button:hover:not(:disabled) {
+.stw-app button:hover:not(:disabled):where(:not(.header-control)) {
   border-color: var(--stw-accent);
   background: var(--stw-accent-soft);
 }
@@ -171,6 +172,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: top;
   border: none;
 }
 
@@ -342,8 +344,9 @@
 
 .stw-look {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 4px 10px;
   font-size: 11px;
   color: var(--stw-muted);
 }
@@ -352,6 +355,7 @@
   display: flex;
   align-items: center;
   gap: 5px;
+  white-space: nowrap;
 }
 
 .stw-app .stw-look input[type="number"] {
@@ -383,6 +387,7 @@
 .stw-start h3 {
   margin: 0;
   border: none;
+  color: var(--stw-ink);
 }
 
 .stw-start p {

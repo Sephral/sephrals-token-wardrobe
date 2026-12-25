@@ -221,6 +221,8 @@ test("backdrops are found by id, name or position and cycle around", () => {
 
 test("new backdrops come from files and skip the known ones", () => {
   const existing = normalizeBackdrops([{img: "worlds/x/a.webp"}], makeId);
+  const single = backdropsFromFiles("worlds/x/c.webp", existing, makeId);
+  assert.deepEqual(single.map(b => b.img), ["worlds/x/c.webp"], "one path is one backdrop, not one per letter");
   const added = backdropsFromFiles(["worlds/x/a.webp?1", "worlds/x/b.webp", "worlds/x/b.webp", ""], existing, makeId);
   assert.equal(added.length, 1);
   assert.equal(added[0].name, "B");

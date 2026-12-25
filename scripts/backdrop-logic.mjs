@@ -108,7 +108,7 @@ export function cycleBackdrop(list, currentId, step) {
 export function backdropsFromFiles(paths, existing, makeId) {
   const known = new Set(existing.map(b => withoutQuery(b.img)));
   const added = [];
-  for ( const path of paths ) {
+  for ( const path of (typeof paths === "string") ? [paths] : paths ) {
     const clean = withoutQuery(path);
     if ( !clean || known.has(clean) ) continue;
     known.add(clean);

@@ -244,7 +244,7 @@ The first button in the module settings, *Sephral’s Modules* (GMs only), opens
 | `stage.place(actor, place)` | Puts a portrait at `left`, `center` or `right` (GM). |
 | `stage.depth(actor, depth)` | How far back a portrait stands: 0 front, 1 middle, 2 back, or `"next"` (GM). |
 | `backdrops.list()` | A copy of the library. |
-| `backdrops.add(paths)` | Adds pictures or videos to the library, known files are skipped (GM). Returns the new backdrops. |
+| `backdrops.add(paths)` | Adds one path or a list of pictures or videos to the library, known files are skipped (GM). Returns the new backdrops. |
 | `backdrops.update(id, changes)`, `backdrops.remove(id)` | Changes a backdrop (`name`, `img`, `sound`, `playlist`, `tint`, `pan`) or removes it (GM). |
 | `backdrops.show(ref)` | Shows a backdrop by id, name or position from 1, `null` takes the picture away (GM). |
 | `backdrops.next()`, `backdrops.previous()` | Steps through the library (GM). |
